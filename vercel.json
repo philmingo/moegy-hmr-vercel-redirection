@@ -1,5 +1,5 @@
 {
   "redirects": [
-    { "source": "/(.*)", "destination": "https://moegy-hmr.netlify.app", "permanent": true }
+    { "source": "/(.*)", "destination": "https://moegy-hmr.netlify.app/$1", "permanent": true }
   ]
 }
